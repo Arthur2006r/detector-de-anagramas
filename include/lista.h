@@ -3,7 +3,7 @@
 
 #include <stdbool.h>
 
-#define MAX_PALAVRA 100
+#define MAX_PALAVRA 1000
 
 typedef struct item {
     char palavra[MAX_PALAVRA];

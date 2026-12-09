@@ -15,8 +15,7 @@ struct tabela_hash {
 };
 
 /**
- * Converte a chave em número e faz % n
- * para obter um índice entre 0 e n - 1.
+ * Converte a chave em número e faz % n para obter um índice entre 0 e n - 1
  */
 static unsigned long hash(char *chave, int n) {
     unsigned long h = 0;

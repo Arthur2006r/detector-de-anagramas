@@ -3,8 +3,6 @@
 
 #include "lista.h"
 
-#define MAX_TABELA_HASH 100
-
 typedef struct slot Slot;
 typedef struct tabela_hash TabelaHash;
 

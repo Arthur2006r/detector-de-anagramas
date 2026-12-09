@@ -94,9 +94,9 @@ static void radix_sort(char **v, int n) {
 
     int *tam = malloc(n * sizeof(int)); // tamanho de cada string
     int *tam_aux = malloc(n * sizeof(int));
-
     char **aux = malloc(n * sizeof(char *));
-    if (!tam || !tam_aux || !aux) {
+
+    if (!tam || !tam_aux || !aux) { // nao alocou corretamente
         free(tam);
         free(tam_aux);
         free(aux);
@@ -108,7 +108,8 @@ static void radix_sort(char **v, int n) {
     for (int i = 0; i < n; i++) {
         tam[i] = strlen(v[i]);
 
-        if (tam[i] > max) max = tam[i];
+        if (tam[i] > max) 
+            max = tam[i];
     }
 
     for (int d = max - 1; d >= 0; d--) {
@@ -143,7 +144,7 @@ static void radix_sort(char **v, int n) {
 }
 
 /**
- * Lê a próxima palavra do arquivo: letras maiúsculas viram minúsculas, espaços separam as palavras
+ * le a proxima palavra do arquivo: letras maiúsculas viram minúsculas, espaços separam as palavras
  * e qualquer outro caractere (pontuação, acentos, números) é removido
  */
 static int le_palavra(FILE *arq, char *palavra) {
